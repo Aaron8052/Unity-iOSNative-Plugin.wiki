@@ -18,7 +18,7 @@
 用于完成的回调
 ### `delegate void UserSettingsChangeCallback()`
 用于用SettingsBundle设置改变的回调
-### `delegate void LongCallback(long score)`
+### `delegate void LongCallback(long value)`
 用于GameCenter长整型回调
 
 ## 对象
