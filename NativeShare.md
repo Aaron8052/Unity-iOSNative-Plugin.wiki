@@ -1,6 +1,7 @@
 # NativeShare
 ## 概述
 提供了与 iOS 系统分享交互的功能，用于处理分享、保存文件、选择文件和保存图片等操作。
+> 如果有API报错或无效，说明需要配置Plist，具体查阅互联网。
 
 ## API
 ### `void SaveImageToAlbum(string imagePath, Action<bool> callback = null)`
