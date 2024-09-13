@@ -33,6 +33,7 @@
 - 构造函数：`UIAlertAction(string actionWithTitle, UIAlertActionStyle style = UIAlertActionStyle.Default)`
 - `actionWithTitle` – 按钮内容
 - `style` – 按钮文字样式 [UIAlertActionStyle](#enum-uialertactionstyle)
+> 注 - [UIAlertActionStyle](Utils#enum-uialertcontrollerstyle)会影响最终呈现在玩家屏幕上的选项顺序，但不会影响回调中的index顺序
 
 ## 枚举
 ### `enum ShareObjectType`
