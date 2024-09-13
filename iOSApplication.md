@@ -18,7 +18,7 @@
 ## API - Settings Bundle用户设置
 用于系统设置中本APP用户设置的交互，如开关、滑块等。
 
-具体Xcode配置请参考[Apple官方文档](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/UserDefaults/Preferences/Preferences.html)
+> 具体Xcode配置请参考[Apple官方文档](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/UserDefaults/Preferences/Preferences.html)
 ### `void OpenAppSettings()`
 打开本App的系统设置界面
 
