@@ -4,10 +4,31 @@
 > 如果有API报错或无效，说明需要配置Plist，具体查阅互联网。
 
 ## API
+### `void CopyImageToClipboard(string imagePath)`
+拷贝指定路径的图片到剪切板
+
+### `void CopyImageToClipboard(byte[] bytes)`
+拷贝bytes形式的图片到剪切板
+
+### `void CopyImageToClipboard(Texture2D texture)`
+拷贝Texture2D形式的图片到剪切板
+
+### `void CopyStringToClipboard(string @string)`
+拷贝string到剪切板
+
+### `void CopyUrlToClipboard(string url)`
+拷贝URL到剪切板（可以被系统识别为URL而非普通的string）
+
 ### `void SaveImageToAlbum(string imagePath, Action<bool> callback = null)`
 保存图片（本地绝对路径）到相册（App安装后首次调用会申请相册权限）
 - `imagePath` – 图片文件的本地绝对路径
 - `callback` – 保存成功回调
+
+### `void SaveImageToAlbum(byte[] bytes, Action<bool> callback = null)`
+保存bytes形式的图片到相册
+
+### `void SaveImageToAlbum(Texture2D texture, Action<bool> callback = null)`
+保存Texture2D 形式的图片到相册
 
 ### `void Share(string message, string url = "", string imagePath = "", Action closeCallback = null)`
 调用系统分享功能
