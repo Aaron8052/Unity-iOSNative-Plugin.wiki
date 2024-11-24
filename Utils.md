@@ -22,6 +22,9 @@
 用于GameCenter长整型回调
 
 ## 对象
+### `struct NSDateComponents`
+见 [NSDateComponents](https://developer.apple.com/documentation/foundation/nsdatecomponents?language=objc)
+
 ### `struct ShareObject`
 指定原生分享（NativeShare）的内容、类型
 - 构造函数：`ShareObject(string content, ShareObjectType type = ShareObjectType.NSString)`
@@ -36,6 +39,9 @@
 > 注 - [UIAlertActionStyle](Utils#enum-uialertcontrollerstyle)会影响最终呈现在玩家屏幕上的选项顺序，但不会影响回调中的index顺序
 
 ## 枚举
+### `enum NSCalendarUnit`
+见 [NSCalendarUnit](https://developer.apple.com/documentation/foundation/nscalendarunit)
+
 ### `enum ShareObjectType`
 指定原生分享（NativeShare）的内容类型
 - `NSString` – 字符串
