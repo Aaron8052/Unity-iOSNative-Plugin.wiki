@@ -16,8 +16,9 @@
 ### `bool UIAccessibilityIsBoldTextEnabled()`
 系统设置 - 粗体文本。
 
-### `[UIContentSizeCategory](Utils#enum-uicontentsizecategory) PreferredContentSizeCategory`
+### `UIContentSizeCategory PreferredContentSizeCategory`
 获取系统字体大小，UIContentSizeCategory.Large 为标准大小。
+- 返回值：[UIContentSizeCategory](Utils#enum-uicontentsizecategory)
 
 ### `float PreferredContentSizeCategoryScale`
 获取系统字体大小缩放比例，1f 为 100% 大小。
