@@ -1,8 +1,7 @@
 # iOSApplication
-## 概述
-此类提供了一些与iOS原生应用相关的功能，如获取 Bundle Identifier、Bundle Version 等
+> 此类提供了一些与iOS原生应用相关的功能，如获取 Bundle Identifier、Bundle Version 等
 
-## API - APP ICON
+## 方法 - APP ICON
 ### `string GetAlternateIconName()`
 获取当前使用的游戏图标
 - 返回值：当前使用的 AppIcon，默认图标返回 null
@@ -11,7 +10,7 @@
 设置要使用的 AppIcon，使用默认图标可传入 null 
 - 返回值：iconName
 
-## API - 获取APP信息
+## 方法 - 获取APP信息
 ### `string GetBundleIdentifier()`
 获取当前应用的Bundle Identifier
 - 返回值：Bundle Identifier (与`Application.identifier`一致)
@@ -24,7 +23,7 @@
 获取应用构建号
 - 返回值：应用构建号
 
-## API - Settings Bundle用户设置
+## 方法 - Settings Bundle用户设置
 用于系统设置中本APP用户设置的交互，如开关、滑块等。
 > 具体Xcode配置请参考[Apple官方文档](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/UserDefaults/Preferences/Preferences.html)
 
