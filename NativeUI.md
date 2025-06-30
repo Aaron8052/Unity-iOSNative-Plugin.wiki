@@ -10,7 +10,7 @@
 
 ### `event Action<UIInterfaceOrientation> OnStatusBarOrientationChanged`
 状态栏朝向变更事件。
-- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](Utils.md#enum-uiinterfaceorientation)）。
+- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
 
 ## 方法
 ### `bool UIAccessibilityIsBoldTextEnabled()`
