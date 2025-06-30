@@ -1,12 +1,11 @@
 # iCloudKeyValueStore
-## 概述
-iCloudKeyValueStore是一个基于iCloud的键值存储服务，可以用来存储一些简单的键值对数据，这些数据会自动同步到iCloud上，可以在多个设备之间共享。
-### 配置
+> iCloudKeyValueStore 是一个基于 iCloud 的键值存储服务，可以用来存储一些简单的键值对数据，这些数据会自动同步到 iCloud 上，可以在多个设备之间共享。
+## 配置
 1. 在Xcode中打开项目，选择项目的target，点击“Signing & Capabilities”选项卡，点击“+ Capability”按钮，选择“iCloud”。
 2. 勾选“Key-value storage”选项。
 > 建议在Unity中编写脚本以在打包Xcode时自动配置
 
-## API
+## 方法
 ### `void Initialize()`
 初始化iCloudKeyValueStore，不需要显式调用，当调用类中的其他方法时会自动初始化。
 
