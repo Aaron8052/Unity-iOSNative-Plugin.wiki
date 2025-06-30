@@ -2,6 +2,15 @@
 ## 概述
 此类提供了一些与iOS原生应用相关的功能，如获取 Bundle Identifier、Bundle Version 等
 
+## API - APP ICON
+### `string GetAlternateIconName()`
+获取当前使用的游戏图标
+- 返回值：当前使用的 AppIcon，默认图标返回 null
+
+### `void SetAlternateIconName(string iconName)`
+设置要使用的 AppIcon，使用默认图标可传入 null 
+- 返回值：iconName
+
 ## API - 获取APP信息
 ### `string GetBundleIdentifier()`
 获取当前应用的Bundle Identifier
