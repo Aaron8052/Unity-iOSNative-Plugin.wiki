@@ -3,6 +3,21 @@
 提供了对 iOS 系统 UI 相关操作的访问，包括打开 Safari 窗口、处理状态栏的显示与隐藏、设置状态栏的样式、显示对话框以及显示临时消息等功能。
 
 ## API
+### `bool UIAccessibilityIsBoldTextEnabled()`
+系统设置 - 粗体文本。
+
+### `event Action OnUIAccessibilityBoldTextStatusChange`
+系统设置 - 粗体文本 状态变更事件。
+
+### `UIContentSizeCategory PreferredContentSizeCategory`
+获取系统字体大小，UIContentSizeCategory.Large 为标准大小。
+
+### `float PreferredContentSizeCategoryScale`
+获取系统字体大小缩放比例，1f 为 100% 大小。
+
+### `event Action OnUIContentSizeCategoryChange`
+系统字体大小变更事件
+
 ### `bool HideHomeIndicator`
 获取或设置是否隐藏 iOS 设备的 Home 指示符。
 - 返回值：如果隐藏 Home 指示符则为 true，否则为 false。
