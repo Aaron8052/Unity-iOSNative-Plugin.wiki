@@ -10,7 +10,7 @@
 
 ### `event Action<UIInterfaceOrientation> OnStatusBarOrientationChanged`
 状态栏朝向变更事件。
-- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
+- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](Utils.md#enum-uiinterfaceorientation)）。
 
 ## 方法
 ### `bool UIAccessibilityIsBoldTextEnabled()`
@@ -33,7 +33,7 @@
 `onCompletionCallback` – 用户关闭窗口后的回调。
 
 ### `UIInterfaceOrientation StatusBarOrientation`
-获取或设置当前的 UI 状态栏朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
+获取或设置当前的 UI 状态栏朝向（[UIInterfaceOrientation](Utils.md#enum-uiinterfaceorientation)）。
 
 ### `bool IsStatusBarHidden()`
 判断当前系统状态栏是否被隐藏。
@@ -42,11 +42,11 @@
 ### `void SetStatusBarHidden(bool hidden, UIStatusBarAnimation withAnimation = UIStatusBarAnimation.None)`
 设置状态栏的隐藏状态。
 - `hidden` – 是否隐藏状态栏。
-- `withAnimation` – 隐藏显示时的动画类型（[UIStatusBarAnimation](/Utils.md#enum-uistatusbaranimation)）。
+- `withAnimation` – 隐藏显示时的动画类型（[UIStatusBarAnimation](Utils.md#enum-uistatusbaranimation)）。
 
 ### `void SetStatusBarStyle(UIStatusBarStyle style, bool animated = false)`
 设置状态栏的样式。
-- `style` – 状态栏的样式（[UIStatusBarStyle](/Utils.md#enum-uistatusbarstyle)）。
+- `style` – 状态栏的样式（[UIStatusBarStyle](Utils.md#enum-uistatusbarstyle)）。
 - `animated` – 是否应用渐变动画。
 
 ### `void ShowTempMessage(string alertString, int duration = 5)`
@@ -59,6 +59,6 @@
 - `title` – 对话框的标题。
 - `message` – 对话框的内容。
 - `callback` – 用户选择的回调，回调参数是选择的选项索引。
-- `style` – 对话框的样式（[UIAlertControllerStyle](/Utils.md#enum-uialertcontrollerstyle)）。
-- `actions` – 对话框的选项（[UIAlertAction](/Utils.md#struct-uialertaction)）数组。
+- `style` – 对话框的样式（[UIAlertControllerStyle](Utils.md#enum-uialertcontrollerstyle)）。
+- `actions` – 对话框的选项（[UIAlertAction](Utils.md#struct-uialertaction)）数组。
 > 注 - [UIAlertActionStyle](Utils#enum-uialertcontrollerstyle)会影响最终呈现在玩家屏幕上的选项顺序，但不会影响回调中的index顺序
