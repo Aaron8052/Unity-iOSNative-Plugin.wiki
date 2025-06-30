@@ -2,21 +2,26 @@
 ## 概述
 提供了对 iOS 系统 UI 相关操作的访问，包括打开 Safari 窗口、处理状态栏的显示与隐藏、设置状态栏的样式、显示对话框以及显示临时消息等功能。
 
-## API
-### `bool UIAccessibilityIsBoldTextEnabled()`
-系统设置 - 粗体文本。
-
+## 事件
 ### `event Action OnUIAccessibilityBoldTextStatusChange`
 系统设置 - 粗体文本 状态变更事件。
+
+### `event Action OnUIContentSizeCategoryChange`
+系统字体大小变更事件
+
+### `event Action<UIInterfaceOrientation> OnStatusBarOrientationChanged`
+状态栏朝向变更事件。
+- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
+
+## 方法
+### `bool UIAccessibilityIsBoldTextEnabled()`
+系统设置 - 粗体文本。
 
 ### `UIContentSizeCategory PreferredContentSizeCategory`
 获取系统字体大小，UIContentSizeCategory.Large 为标准大小。
 
 ### `float PreferredContentSizeCategoryScale`
 获取系统字体大小缩放比例，1f 为 100% 大小。
-
-### `event Action OnUIContentSizeCategoryChange`
-系统字体大小变更事件
 
 ### `bool HideHomeIndicator`
 获取或设置是否隐藏 iOS 设备的 Home 指示符。
@@ -26,10 +31,6 @@
 调用游戏内 Safari 窗口打开指定的 URL。
 `url` – 要打开的 URL。
 `onCompletionCallback` – 用户关闭窗口后的回调。
-
-### `event Action<UIInterfaceOrientation> OnStatusBarOrientationChanged`
-状态栏朝向变更事件。
-- 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
 
 ### `UIInterfaceOrientation StatusBarOrientation`
 获取或设置当前的 UI 状态栏朝向（[UIInterfaceOrientation](/Utils.md#enum-uiinterfaceorientation)）。
