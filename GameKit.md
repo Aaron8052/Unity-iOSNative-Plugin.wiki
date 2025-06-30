@@ -6,7 +6,7 @@ GameKit是苹果提供的一套游戏开发框架，提供了一些游戏开发�
 - 在Xcode中打开项目，选择项目的target，点击“Signing & Capabilities”选项卡，点击“+ Capability”按钮，选择“Game Center”。
 > 建议在Unity中编写脚本以在打包Xcode时自动配置
 
-## API
+## 方法
 ### `void ShowGameCenterView(Action gameCenterViewControllerDidFinish = null)`
 显示Game Center界面
 - `gameCenterViewControllerDidFinish` – 用户关闭GC以及GC调用失败时的回调
