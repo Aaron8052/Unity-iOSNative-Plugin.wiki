@@ -39,6 +39,21 @@
 > 注 - [UIAlertActionStyle](Utils#enum-uialertcontrollerstyle)会影响最终呈现在玩家屏幕上的选项顺序，但不会影响回调中的index顺序
 
 ## 枚举
+### `enum UIContentSizeCategory`
+- `Unspecified = -1` – 未指定
+- `ExtraSmall = 0` – 80%
+- `Small = 1` – 85%
+- `Medium = 2` – 90%
+- `Large = 3` – 100%
+- `ExtraLarge = 4` – 110%
+- `ExtraExtraLarge = 5` – 120%
+- `ExtraExtraExtraLarge = 6` – 135%
+- `AccessibilityMedium = 7` – 160%
+- `AccessibilityLarge = 8` – 190%
+- `AccessibilityExtraLarge = 9` – 235%
+- `AccessibilityExtraExtraLarge = 10` – 275%
+- `AccessibilityExtraExtraExtraLarge = 11` – 310%
+
 ### `enum NSCalendarUnit`
 见 [NSCalendarUnit](https://developer.apple.com/documentation/foundation/nscalendarunit)
 
