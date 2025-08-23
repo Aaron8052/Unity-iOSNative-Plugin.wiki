@@ -2,13 +2,13 @@
 > 提供了对 iOS 系统 UI 相关操作的访问，包括打开 Safari 窗口、处理状态栏的显示与隐藏、设置状态栏的样式、显示对话框以及显示临时消息等功能。
 
 ## 事件
-### `event Action OnUIAccessibilityBoldTextStatusChange`
+### `event Action UIAccessibilityBoldTextStatusChange`
 系统设置 - 粗体文本 状态变更事件。
 
-### `event Action OnUIContentSizeCategoryChange`
+### `event Action UIContentSizeCategoryChange`
 系统字体大小变更事件
 
-### `event Action<UIInterfaceOrientation> OnStatusBarOrientationChanged`
+### `event Action<UIInterfaceOrientation> StatusBarOrientationChanged`
 状态栏朝向变更事件。
 - 事件参数：当前的 UI 朝向（[UIInterfaceOrientation](Utils#enum-uiinterfaceorientation)）。
 
